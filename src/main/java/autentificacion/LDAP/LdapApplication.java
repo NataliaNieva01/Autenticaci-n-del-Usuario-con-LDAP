@@ -10,4 +10,5 @@ public class LdapApplication {
         SpringApplication.run(LdapApplication.class, args);
     }
 
+
 }
